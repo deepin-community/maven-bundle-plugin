@@ -1,0 +1,14 @@
+Description: Fix the compatibility with the version of Doxia in Debian
+Author: Emmanuel Bourg <ebourg@apache.org>
+Forwarded: not-needed
+--- a/src/main/java/org/apache/felix/bundleplugin/baseline/BaselineReport.java
++++ b/src/main/java/org/apache/felix/bundleplugin/baseline/BaselineReport.java
+@@ -324,7 +324,7 @@
+         return !skip && outputDirectory != null;
+     }
+ 
+-    public void generate( @SuppressWarnings( "deprecation" ) org.codehaus.doxia.sink.Sink sink, Locale locale )
++    public void generate( @SuppressWarnings( "deprecation" ) Sink sink, Locale locale )
+         throws MavenReportException
+     {
+         final Context ctx = new Context();

@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: Apache Felix Maven Bundle Plugin
-Upstream-Contact: http://felix.apache.org/site/apache-felix-maven-bundle-plugin-bnd.html
-Source: http://www.apache.org/dist/felix/
+Upstream-Contact: https://felix.apache.org/documentation/subprojects/apache-felix-maven-bundle-plugin-bnd.html
+Source: https://felix.apache.org/documentation/downloads.html
 Files-Excluded: *.jar *.class
 
 Files: *
